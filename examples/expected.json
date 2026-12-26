@@ -1,0 +1,14 @@
+{
+  "type": "wazuh",
+  "source": "Wazuh",
+  "sourceRef": "001-5712-demo-001",
+  "title": "[Wazuh] 5712 | Repeated SSH attempts for an unknown user",
+  "description": "Synthetic event for offline review.",
+  "severity": 2,
+  "tlp": 2,
+  "pap": 1,
+  "tags": [
+    "agent:lab-endpoint",
+    "rule:5712"
+  ]
+}

@@ -1,0 +1,8 @@
+<!-- Wazuh 4.14 lab rule. Check that the ID is free before any local use. -->
+<group name="bmi,">
+  <rule id="100998" level="5">
+    <program_name>^bmilab$</program_name>
+    <match>BMI_SOC_OK</match>
+    <description>Lab agent connectivity check</description>
+  </rule>
+</group>

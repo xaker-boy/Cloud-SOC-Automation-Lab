@@ -1,0 +1,6 @@
+{
+  "id": "demo-001",
+  "agent": {"id": "001", "name": "lab-endpoint"},
+  "rule": {"id": "5712", "level": 10},
+  "data": {"srcip": "[REDACTED]"}
+}
